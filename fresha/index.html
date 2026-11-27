@@ -271,6 +271,32 @@ footer a{color:var(--pastel);font-weight:700}
 @media (min-width:1700px){body{zoom:1.3}}
 @media (min-width:2200px){body{zoom:1.65}}
 @media (min-width:2800px){body{zoom:2}}
+/* trust strip */
+.trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px}
+.trust div{padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--line)}
+.trust b{display:block;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.05;color:var(--pebble)}
+.trust span{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-top:4px;line-height:1.3}
+.week,.tap{display:none}
+@keyframes tapring{0%{opacity:.95;box-shadow:0 0 0 0 rgba(209,254,81,.85)}100%{opacity:0;box-shadow:0 0 0 26px rgba(209,254,81,0)}}
+@media (min-width:1024px){
+  .hero{grid-template-areas:"eye stage" "h1 stage" "lede stage" "ticket stage" "cta stage" "fine stage" ". stage" "trust trust"}
+  .hero>.trust{grid-area:trust;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+  .trust div{padding:18px 22px;border-radius:20px}
+  .trust b{font-size:30px}
+  .trust span{font-size:13.5px}
+  .me:not(.hand){-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 95%);mask-image:linear-gradient(180deg,#000 72%,transparent 95%)}
+  .feed{top:auto;bottom:40%;flex-direction:column-reverse}
+  .n{transition:box-shadow .5s var(--ease)}
+  .n.hot{box-shadow:0 0 0 2px var(--lime),0 0 26px 2px rgba(209,254,81,.55)}
+  .week{display:block;position:absolute;left:9px;right:9px;bottom:58px;padding:10px 12px 11px;border-radius:14px;background:rgba(255,255,255,.13);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);color:#fff}
+  .week small{display:block;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--pastel)}
+  .week b{display:block;font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.02em;line-height:1.15;font-variant-numeric:tabular-nums}
+  .week .bars{display:flex;align-items:flex-end;gap:5px;height:36px;margin-top:7px}
+  .week .bars i{flex:1;border-radius:4px 4px 2px 2px;background:rgba(255,255,255,.3);transition:height .6s var(--spring),background .4s}
+  .week .bars i.on{background:var(--lime)}
+  .tap{display:block;position:absolute;z-index:5;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;pointer-events:none;opacity:0}
+  .tap.go{animation:tapring .9s var(--ease)}
+}
 @media (max-width:380px){.big{font-size:50px}.reel{grid-template-columns:120px 1fr}.rphone{width:120px}}
 @media (prefers-reduced-motion:reduce){.blob,.cta::after,.dot,.finger,.typing i{animation:none!important}.n{animation:fadein .5s both!important}}
 @keyframes fadein{from{opacity:0}to{opacity:1}}
@@ -298,9 +324,11 @@ footer a{color:var(--pastel);font-weight:700}
           <span class="isl"></span><span class="moon"></span>
           <div class="clock"><b id="clk">3:07</b><span id="clkd" data-t="sat">Saturday</span></div>
           <div class="feed" id="feed"></div>
+          <div class="week" id="week"><small data-t="wkL">This week</small><b id="wkv">0 new bookings</b><div class="bars"><i style="height:45%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:55%"></i><i class="on" id="wkbar" style="height:12%"></i><i style="height:8%"></i></div></div>
         </div></div>
         <img class="me" src="assets/arod-hero.webp" alt="" width="900" height="1200">
         <img class="me hand" src="assets/arod-hand.webp?v=3" alt="" width="900" height="1200">
+        <span class="tap" id="tap"></span>
         <div class="tag" id="tag" data-t="tag">You're asleep. It's booking.</div>
       </div>
 
@@ -318,6 +346,13 @@ footer a{color:var(--pastel);font-weight:700}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
       <p class="fine" data-t="fine">One tap copies the code. Paste AROD30 when Fresha asks for a promo code. New accounts only.</p>
+
+      <div class="trust">
+        <div><b>NAHA 2024</b><span data-t="tr1">Barber of the Year</span></div>
+        <div><b>6M+</b><span data-t="tr2">followers across socials</span></div>
+        <div><b data-t="tr3b">20+ yrs</b><span data-t="tr3">behind the chair</span></div>
+        <div><b>Bad Bunny</b><span data-t="tr4">I created his signature cut</span></div>
+      </div>
     </div>
 
     <section>
@@ -405,6 +440,7 @@ footer a{color:var(--pastel);font-weight:700}
     <a class="cta" id="cta3" href="https://join.fresha.com/A-Rod" target="_blank" rel="noopener" data-copy><span data-t="ctaBar">Get 30% off</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </div>
+<script data-goatcounter="https://arodfresha.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 
@@ -414,9 +450,9 @@ footer a{color:var(--pastel);font-weight:700}
 var JOIN="https://join.fresha.com/A-Rod", CODE="AROD30";
 var T={
  en:{u1svc:"Skin fade · Sat 10:00",u1pend:"Deposit pending",u1paid:"€10 paid ✓",u1rem:"Reminder sent · 24h before",u1keep:"No-show? You still keep the €10",u2a:"yo you got anything sat?",u2b:"Sat 10:30 is open. Want it?",u2c:"yes 🙏",u2d:"Booked · Sat 10:30 ✓",u3day:"Sat 23",u3open:"4 open slots",u3btn:"Book 11:00",u3done:"Booked ✓ See you Sat",outH:"See you inside.",outS:"Code AROD30 · 30% off your Fresha subscription",eyebrow:"A-ROD's code · live now",h1:"Your chair, <em>booked while you sleep.</em>",lede:"Clients book themselves 24/7, deposits stop no-shows, and Fresha answers the texts while you cut.",sat:"Saturday",tag:"You're asleep. It's booking.",tagDay:"3 new bookings by 7 AM",off:"OFF",for:"your Fresha subscription",copy:"Copy code",copied:"Copied ✓",cta:"Copy AROD30 &amp; sign up",fine:"One tap copies the code. Paste AROD30 when Fresha asks for a promo code. New accounts only.",whatL:"What changes",whatH:"Same chair. Less chaos.",s1h:"No-shows pay you anyway",s1a:"Before:",s1b:"an empty chair and a lost hour.",s1c:"Now:",s1d:"a deposit at booking, reminders before the cut.",s2h:"Texts answered for you",s2b:"\"u up?\" at 3 AM, mid-fade.",s2d:"Fresha's AI concierge replies and books them.",s3h:"Clients just tap a button",s3b:"ten messages to find one slot.",s3d:"they see your open slots and book in seconds.",calcL:"Do the math",calcH:"What are empty chairs costing you?",price:"Your average service",miss:"No-shows per week",lossL:"Lost every year",lossS:"Based on 50 working weeks.",cta2:"Stop the leak with AROD30",quote:"“You're not a barber. You're a receptionist who cuts hair 24/7 for free.”",cite:"A-ROD · NAHA Barber of the Year 2024",howL:"How to claim it",howH:"Three steps. Two minutes.",st1:"Tap the green button. AROD30 is copied for you.",st2:"Create your Fresha account and add your services.",st3:"When Fresha asks for a promo code, paste <code>AROD30</code>. That's your 30% off.",q1:"Who is this for?",a1:"Barbers, stylists, nail techs and beauty pros. Solo in a suite or running a full shop.",q2:"I already use Fresha. Can I use the code?",a2:"The code is for new Fresha accounts. Fresha sets the offer terms.",q3:"Where do I put the code?",a3:"During sign-up, in the promo code field. Copy it above if you haven't yet.",q4:"The code didn't work. What now?",a4:"DM me \"FRESHA\" on Instagram @arod23pr and my team will sort it out.",foot1:"A-ROD · Fresha Global Ambassador · Paid partnership with Fresha",yourCode:"Your code",ctaBar:"Get 30% off",toast:"AROD30 copied. Paste it at sign-up.",
-  feed:[["text","Marcus","bro u up?"],["book","Jay booked","Sat 10:00 · Paid ✓"],["text","Luis","squeeze me in sat?"],["book","Luis booked","Sat 11:30 · Paid ✓"],["book","Dre booked","Sat 13:00 · Paid ✓"]],day:"Good morning"},
+  feed:[["text","Marcus","bro u up?"],["book","Jay booked","Sat 10:00 · Paid ✓"],["text","Luis","squeeze me in sat?"],["book","Luis booked","Sat 11:30 · Paid ✓"],["book","Dre booked","Sat 13:00 · Paid ✓"]],day:"Good morning",wkL:"This week",wkN:"new bookings",wk1:"new booking",tr1:"Barber of the Year",tr2:"followers across socials",tr3b:"20+ yrs",tr3:"behind the chair",tr4:"I created his signature cut"},
  es:{u1svc:"Skin fade · sáb 10:00",u1pend:"Depósito pendiente",u1paid:"€10 pagado ✓",u1rem:"Recordatorio enviado · 24h antes",u1keep:"¿No-show? Igual te quedas los €10",u2a:"bro ¿tienes algo el sábado?",u2b:"El sábado a las 10:30 está libre. ¿Lo quieres?",u2c:"sí 🙏",u2d:"Reservado · sáb 10:30 ✓",u3day:"sáb 23",u3open:"4 horas libres",u3btn:"Reservar 11:00",u3done:"Reservado ✓ Nos vemos el sábado",outH:"Nos vemos dentro.",outS:"Código AROD30 · 30% off en tu suscripción de Fresha",eyebrow:"Código de A-ROD · activo",h1:"Tu silla, <em>reservada mientras duermes.</em>",lede:"Tus clientes reservan solos 24/7, los depósitos frenan los no-shows y Fresha contesta los mensajes mientras cortas.",sat:"sábado",tag:"Tú duermes. Fresha reserva.",tagDay:"3 citas nuevas antes de las 7",off:"OFF",for:"en tu suscripción de Fresha",copy:"Copiar código",copied:"Copiado ✓",cta:"Copia AROD30 y regístrate",fine:"Un toque copia el código. Pega AROD30 cuando Fresha pida el código promocional. Solo cuentas nuevas.",whatL:"Lo que cambia",whatH:"La misma silla. Sin el caos.",s1h:"Los no-shows igual te pagan",s1a:"Antes:",s1b:"silla vacía y una hora perdida.",s1c:"Ahora:",s1d:"depósito al reservar y recordatorios antes del corte.",s2h:"Mensajes contestados por ti",s2b:"\"¿estás?\" a las 3 AM, en medio del fade.",s2d:"el AI concierge de Fresha contesta y agenda.",s3h:"Tus clientes solo tocan un botón",s3b:"diez mensajes para encontrar un hueco.",s3d:"ven tus horas libres y reservan en segundos.",calcL:"Haz la cuenta",calcH:"¿Cuánto te cuestan las sillas vacías?",price:"Tu servicio promedio",miss:"No-shows por semana",lossL:"Perdido cada año",lossS:"Basado en 50 semanas de trabajo.",cta2:"Para la fuga con AROD30",quote:"“No eres barbero. Eres un recepcionista que corta pelo 24/7 y de gratis.”",cite:"A-ROD · NAHA Barbero del Año 2024",howL:"Cómo reclamarlo",howH:"Tres pasos. Dos minutos.",st1:"Toca el botón verde. AROD30 se copia solo.",st2:"Crea tu cuenta de Fresha y añade tus servicios.",st3:"Cuando Fresha pida el código promocional, pega <code>AROD30</code>. Ese es tu 30% off.",q1:"¿Para quién es?",a1:"Barberos, estilistas, técnicas de uñas y profesionales de belleza. Solo en un suite o con barbería completa.",q2:"Ya uso Fresha. ¿Puedo usar el código?",a2:"El código es para cuentas nuevas de Fresha. Fresha define los términos de la oferta.",q3:"¿Dónde pongo el código?",a3:"Al registrarte, en el campo de código promocional. Cópialo arriba si aún no lo hiciste.",q4:"El código no funcionó. ¿Y ahora?",a4:"Escríbeme \"FRESHA\" por Instagram @arod23pr y mi equipo lo resuelve.",foot1:"A-ROD · Embajador Global de Fresha · Colaboración pagada con Fresha",yourCode:"Tu código",ctaBar:"30% off ya",toast:"AROD30 copiado. Pégalo al registrarte.",
-  feed:[["text","Marcus","bro ¿estás?"],["book","Jay reservó","sáb 10:00 · Pagado ✓"],["text","Luis","¿me metes el sábado?"],["book","Luis reservó","sáb 11:30 · Pagado ✓"],["book","Dre reservó","sáb 13:00 · Pagado ✓"]],day:"Buenos días"}
+  feed:[["text","Marcus","bro ¿estás?"],["book","Jay reservó","sáb 10:00 · Pagado ✓"],["text","Luis","¿me metes el sábado?"],["book","Luis reservó","sáb 11:30 · Pagado ✓"],["book","Dre reservó","sáb 13:00 · Pagado ✓"]],day:"Buenos días",wkL:"Esta semana",wkN:"reservas nuevas",wk1:"reserva nueva",tr1:"Barbero del Año",tr2:"seguidores en redes",tr3b:"20+ años",tr3:"detrás de la silla",tr4:"Creé su corte insignia"}
 };
 var lang="en";
 try{var s=localStorage.getItem("arod-lang");if(s)lang=s;else if((navigator.language||"").toLowerCase().indexOf("es")===0)lang="es";}catch(e){if((navigator.language||"").toLowerCase().indexOf("es")===0)lang="es";}
@@ -439,16 +475,34 @@ function fallback(){try{var t=document.createElement("textarea");t.value=CODE;t.
 document.getElementById("copy1").onclick=copyCode;
 document.getElementById("copy2").onclick=copyCode;
 document.querySelectorAll("#cta1,[data-copy]").forEach(function(a){a.addEventListener("click",copyCode);});
+/* stats: which buttons get tapped */
+function track(n){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:n,title:n,event:true});}catch(e){}}
+document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest(".cta,#copy1,#copy2,#b-en,#b-es");if(!t)return;
+  var n=t.classList.contains("cta")?(t.id==="cta1"?"signup-hero":t.id==="cta3"?"signup-sticky-bar":(t.closest(".calc")?"signup-calculator":"signup-bottom")):t.id==="copy1"?"copy-code-ticket":t.id==="copy2"?"copy-code-bar":t.id==="b-es"?"lang-es":"lang-en";
+  track(n);},true);
 
 /* phone story: 3:07 night, texts turn into bookings, then 7:00 morning */
 var feed=document.getElementById("feed"),scr=document.getElementById("scr"),clk=document.getElementById("clk"),clkd=document.getElementById("clkd"),tag=document.getElementById("tag"),timers=[];
 function note(kind,title,sub){var d=document.createElement("div");d.className="n "+kind;d.innerHTML='<i>'+(kind==="book"?"f":"💬")+'</i><div><b></b><small></small></div>';d.querySelector("b").textContent=title;d.querySelector("small").textContent=sub;return d;}
+var wk=0,wkv=document.getElementById("wkv"),wkbar=document.getElementById("wkbar"),tap=document.getElementById("tap"),hand=document.querySelector(".me.hand"),stage=document.querySelector(".stage"),desk=window.matchMedia("(min-width:1024px)");
+function aim(){/* line the newest notification up with the fingertip (desktop) */
+  if(!desk.matches||!hand||!hand.complete){feed.style.bottom="";return;}
+  var h=hand.getBoundingClientRect(),sc=scr.getBoundingClientRect(),st=stage.getBoundingClientRect();if(!h.width||!sc.height)return;
+  var tx=h.left+h.width*.351,ty=h.top+h.height*.6425,half=sc.height*.043;
+  feed.style.bottom=Math.max(8,Math.min(70,(sc.bottom-ty-half)/sc.height*100))+"%";
+  tap.style.left=((tx-st.left)/st.width*100)+"%";tap.style.top=((ty-st.top)/st.height*100)+"%";}
+function onNew(quiet){var c=feed.firstElementChild;if(!c)return;
+  [].forEach.call(feed.children,function(e){e.classList.remove("hot")});c.classList.add("hot");
+  if(c.classList.contains("book"))wk++;
+  wkv.textContent=wk+" "+(wk===1?T[lang].wk1:T[lang].wkN);wkbar.style.height=Math.min(95,12+wk*24)+"%";
+  if(!quiet&&desk.matches){tap.classList.remove("go");void tap.offsetWidth;tap.classList.add("go");}}
+window.addEventListener("resize",aim);if(hand)hand.addEventListener("load",aim);window.addEventListener("load",aim);setTimeout(aim,300);
 function restart(){timers.forEach(clearTimeout);timers=[];feed.innerHTML="";scr.classList.remove("day");clk.textContent="3:07";clkd.textContent=T[lang].sat;tag.textContent=T[lang].tag;
   var f=T[lang].feed,still=false;
   if(still){f.forEach(function(x){feed.prepend(note(x[0],x[1],x[2]))});return;}
   /* show two right away so the first frame is never empty */
-  feed.prepend(note(f[0][0],f[0][1],f[0][2]));feed.prepend(note(f[1][0],f[1][1],f[1][2]));
-  for(var i=2;i<f.length;i++)(function(x,k){timers.push(setTimeout(function(){feed.prepend(note(x[0],x[1],x[2]));while(feed.children.length>4)feed.lastChild.remove();},900*k));})(f[i],i-1);
+  wk=0;feed.prepend(note(f[0][0],f[0][1],f[0][2]));onNew(true);feed.prepend(note(f[1][0],f[1][1],f[1][2]));onNew(true);
+  for(var i=2;i<f.length;i++)(function(x,k){timers.push(setTimeout(function(){feed.prepend(note(x[0],x[1],x[2]));while(feed.children.length>4)feed.lastChild.remove();onNew();},900*k));})(f[i],i-1);
   timers.push(setTimeout(function(){scr.classList.add("day");clk.textContent="7:00";clkd.textContent=T[lang].day;tag.textContent=T[lang].tagDay;},900*f.length));
   timers.push(setTimeout(restart,900*f.length+3600));
 }
