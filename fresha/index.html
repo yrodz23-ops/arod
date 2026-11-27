@@ -1,0 +1,409 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta property="og:title" content="A-ROD x Fresha · 30% off with AROD30"><meta property="og:description" content="Code AROD30 for 30% off your Fresha subscription. Clients book 24/7, deposits stop no-shows."><meta property="og:image" content="assets/arod-hero.webp"><style>:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
+<title>A-ROD × Fresha</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="A-ROD's Fresha offer for barbers and beauty pros: code AROD30 for 30% off your Fresha subscription.">
+<meta name="theme-color" content="#060911">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@500;600;700;800&display=swap">
+<style>
+/* Layout: one narrow phone-first column on Fresha "Curtain Close" night. One job: copy AROD30 and sign up. A sticky code bar follows the reader the whole way down. */
+:root{
+  color-scheme:dark;
+  --night:#060911;      /* Fresha Curtain Close */
+  --night2:#0d1020;
+  --prince:#786AF7;     /* Fresha Prince */
+  --pastel:#D5D3FF;     /* Prince Pastel */
+  --lime:#D1FE51;       /* Limelight */
+  --pebble:#F3F1EF;     /* Pebble */
+  --coral:#F05454;
+  --muted:#A6A3C6;
+  --line:rgba(213,211,255,.16);
+  --display:"Bricolage Grotesque","SF Pro Display",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Manrope","SF Pro Text",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --spring:cubic-bezier(.34,1.56,.64,1);
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box}
+html{background:var(--night);scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--pebble);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+img,video{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:8px}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* ambient light */
+.field{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(90px)}
+.b1{width:80vmax;height:80vmax;left:-30vmax;top:-38vmax;background:radial-gradient(circle,var(--prince),transparent 62%);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+.b2{width:50vmax;height:50vmax;right:-22vmax;top:45vh;background:radial-gradient(circle,#3d35d9,transparent 60%);opacity:.35;animation:drift 28s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(8vw,6vh) scale(1.06)}}
+main{position:relative;z-index:1}
+
+/* top */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:16px 6px}
+.lock{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:17px;letter-spacing:.02em}
+.lock .x{color:var(--muted);font-weight:600}
+.lock img{height:20px;width:auto}
+.seg{display:inline-flex;padding:3px;border-radius:999px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px var(--line)}
+.seg button{border:0;background:none;padding:6px 11px 6px 8px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
+.seg .flag{width:20px;height:14px;border-radius:3px;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+.seg button[aria-pressed="true"]{background:var(--pebble);color:var(--night)}
+
+/* hero */
+.hero{padding-block:14px 8px;display:flex;flex-direction:column;gap:16px}
+.eyebrow{align-self:flex-start;display:inline-flex;gap:8px;align-items:center;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pastel);padding:6px 12px;border-radius:999px;background:rgba(120,106,247,.2);box-shadow:inset 0 0 0 1px rgba(120,106,247,.45)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(209,254,81,.6)}70%,100%{box-shadow:0 0 0 9px rgba(209,254,81,0)}}
+h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(40px,11vw,60px);line-height:.95;letter-spacing:-.035em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--lime)}
+.lede{margin:0;color:#DAD8EE;font-size:17px;max-width:38ch;text-wrap:pretty}
+
+/* stage: phone + A-ROD */
+.stage{position:relative;height:410px;margin-top:4px}
+.me{position:absolute;right:-18px;top:-34px;width:80%;max-width:400px;height:auto;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
+.phone{position:absolute;left:0;top:10px;width:min(50%,232px);aspect-ratio:9/18.5;border-radius:34px;padding:7px;background:linear-gradient(145deg,#3a3a46,#0c0d13 40%,#2a2a35);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.18),0 30px 60px -18px rgba(0,0,0,.85),0 0 50px -10px rgba(120,106,247,.6);z-index:2}
+.scr{position:relative;height:100%;border-radius:28px;overflow:hidden;background:linear-gradient(180deg,#1b1640,#0a0a18 70%);transition:background 1.2s var(--ease)}
+.scr.day{background:linear-gradient(180deg,#8f84ff,#5747d9 60%,#2b2380)}
+.isl{position:absolute;top:8px;left:50%;width:34%;height:16px;margin-left:-17%;border-radius:10px;background:#000;z-index:3}
+.clock{position:absolute;top:34px;left:0;right:0;text-align:center}
+.clock b{display:block;font-family:var(--display);font-weight:800;font-size:46px;letter-spacing:-.03em;line-height:1}
+.clock span{font-size:11px;font-weight:700;color:var(--pastel)}
+.moon{position:absolute;top:40px;right:20px;width:16px;height:16px;border-radius:50%;box-shadow:inset -5px -2px 0 0 #ffeeb0;transition:opacity .6s}
+.scr.day .moon{opacity:0}
+.feed{position:absolute;left:9px;right:9px;top:118px;display:flex;flex-direction:column;gap:7px}
+.n{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:center;padding:8px 9px;border-radius:14px;background:rgba(255,255,255,.9);color:var(--night);transform-origin:top center;animation:drop .5s var(--spring) both}
+.n i{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px}
+.n.text i{background:#34c759;color:#fff}
+.n.book i{background:var(--prince);color:#fff}
+.n b{display:block;font-size:10.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.n small{display:block;font-size:10px;color:#55537a;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@keyframes drop{from{opacity:0;transform:translateY(-12px) scale(.94)}to{opacity:1;transform:none}}
+.tag{position:absolute;left:8%;bottom:20px;z-index:3;padding:8px 12px;border-radius:14px;background:var(--lime);color:var(--night);font-weight:800;font-size:13px;box-shadow:0 14px 30px -12px rgba(209,254,81,.6);transform:rotate(-4deg)}
+
+/* ticket */
+.ticket{position:relative;border-radius:24px;padding:18px;display:grid;grid-template-columns:1fr auto;gap:2px 14px;align-items:center;background:linear-gradient(135deg,rgba(120,106,247,.6),rgba(61,53,217,.3) 60%,rgba(120,106,247,.4));box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 0 0 1px rgba(213,211,255,.35),0 24px 50px -24px rgba(120,106,247,.9)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--night)}
+.ticket::before{left:-9px}.ticket::after{right:-9px}
+.big{font-family:var(--display);font-weight:800;font-size:60px;line-height:.9;letter-spacing:-.04em}
+.big small{font-size:22px;margin-left:3px;letter-spacing:0}
+.for{font-size:13px;font-weight:700;color:var(--pastel)}
+.codebox{grid-column:2;grid-row:1/3;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.code{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.12em;padding:8px 12px;border-radius:12px;background:rgba(6,9,17,.6);box-shadow:inset 0 0 0 1px rgba(213,211,255,.3);user-select:all}
+.copy{border:0;font-size:12px;font-weight:800;padding:8px 14px;border-radius:999px;background:var(--pebble);color:var(--night);transition:transform .35s var(--spring),background .3s}
+.copy:active{transform:scale(.94)}
+.copy.done{background:var(--lime)}
+
+.cta{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:0 20px;border-radius:20px;background:var(--lime);color:var(--night);font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.01em;text-align:center;box-shadow:0 16px 40px -14px rgba(209,254,81,.6);transition:transform .45s var(--spring)}
+.cta::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.4s var(--ease) infinite 1.4s}
+@keyframes shine{0%{transform:translateX(-120%)}40%,100%{transform:translateX(120%)}}
+.cta:active{transform:scale(.97)}
+.cta svg{width:22px;height:22px;flex:none}
+.fine{margin:0;text-align:center;font-size:12.5px;color:var(--muted)}
+
+/* sections */
+section{padding-block:44px 0}
+.label{margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}
+h2{margin:0 0 18px;font-family:var(--display);font-weight:800;font-size:clamp(30px,8vw,40px);line-height:1;letter-spacing:-.03em;text-wrap:balance}
+.panel{border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));box-shadow:inset 0 0 0 1px var(--line);padding:18px}
+
+/* before / after scenes: real app-style UI, not cartoons */
+.scenes{display:flex;flex-direction:column;gap:14px}
+.scene{display:flex;flex-direction:column;gap:14px}
+.scene h3{margin:0 0 4px;font-size:18px;line-height:1.25}
+.scene p{margin:0;color:var(--muted);font-size:14.5px}
+.scene .was{color:var(--coral);font-weight:700}
+.scene .now{color:var(--lime);font-weight:700}
+.ui{position:relative;min-height:176px;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:9px;justify-content:center;background:radial-gradient(120% 90% at 100% 0%,rgba(120,106,247,.28),transparent 60%),#0b0e1c;box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}
+.ui [data-s]{transition:opacity .45s var(--ease),transform .55s var(--spring)}
+.ui [data-s].hide{opacity:0;transform:translateY(10px) scale(.97)}
+.card{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:#fff;color:var(--night)}
+.av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff;background:linear-gradient(135deg,#9d8fff,var(--prince))}
+.cx b{display:block;font-size:14px}.cx small{display:block;font-size:12px;color:#5b5878;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip{position:relative;font-size:11.5px;font-weight:800;border-radius:999px;padding:6px 10px;background:#ecebf3;color:#6b6890;white-space:nowrap;transition:background .4s,color .4s}
+.chip i{font-style:normal}.chip i+i{display:none}
+.chip.x{background:var(--lime);color:var(--night)}.chip.x i{display:none}.chip.x i+i{display:inline}
+.note{display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px var(--line);font-size:13px;font-weight:700;color:var(--pebble)}
+.note .ic{width:24px;height:24px;flex:none;border-radius:8px;display:grid;place-items:center;font-size:12px;background:rgba(120,106,247,.35)}
+.note.good{color:var(--lime)}.note.good .ic{background:var(--lime);color:var(--night);font-weight:800}
+.chat .msg{max-width:78%;padding:9px 13px;border-radius:18px;font-size:13.5px;line-height:1.3}
+.chat .in{align-self:flex-start;background:#2a2d3e;color:var(--pebble);border-bottom-left-radius:6px}
+.chat .out{align-self:flex-end;background:var(--prince);color:#fff;border-bottom-right-radius:6px}
+.chat .out small{display:block;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--pastel);margin-bottom:2px}
+.typing{align-self:flex-end;display:flex;gap:4px;padding:11px 13px;border-radius:18px;background:rgba(120,106,247,.45)}
+.typing i{width:6px;height:6px;border-radius:50%;background:#fff;animation:dots 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dots{0%,60%,100%{opacity:.35;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.pill{align-self:center;padding:7px 14px;border-radius:999px;background:var(--lime);color:var(--night);font-weight:800;font-size:13px}
+.ph{display:flex;justify-content:space-between;align-items:baseline}.ph b{font-size:15px}.ph small{font-size:12px;color:var(--muted)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.slots span{text-align:center;padding:8px 0;border-radius:10px;font-weight:800;font-size:13px;background:#fff;color:var(--night);transition:background .3s,color .3s,transform .3s var(--spring)}
+.slots .off{background:rgba(255,255,255,.06);color:#56536f;text-decoration:line-through}
+.slots .tgt.x{background:var(--prince);color:#fff;transform:scale(1.06)}
+.go{text-align:center;padding:10px;border-radius:12px;font-weight:800;font-size:14px;background:rgba(255,255,255,.1);color:var(--pebble);transition:background .35s,color .35s}
+.go i{font-style:normal}.go i+i{display:none}
+.go.x{background:var(--lime);color:var(--night)}.go.x i{display:none}.go.x i+i{display:inline}
+.finger{position:absolute;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.85);box-shadow:0 0 0 6px rgba(255,255,255,.25);left:50%;top:62%;margin-left:-13px;animation:tapf 1.4s var(--ease) infinite;pointer-events:none}
+@keyframes tapf{0%{transform:translate(30px,30px) scale(1)}45%{transform:none scale(1)}60%{transform:scale(.75)}100%{transform:scale(1);opacity:.0}}
+
+/* calculator */
+.calc{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-direction:column;gap:8px}
+.row label{display:flex;justify-content:space-between;font-weight:700;font-size:14.5px}
+.row label output{font-family:var(--display);font-weight:800;font-size:18px;color:var(--lime);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--lime);height:28px}
+.loss{border-radius:20px;padding:18px;background:rgba(240,84,84,.12);box-shadow:inset 0 0 0 1px rgba(240,84,84,.35);text-align:center}
+.loss span{display:block;font-size:13px;font-weight:700;color:#ffb3b3;letter-spacing:.06em;text-transform:uppercase}
+.loss b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(46px,13vw,64px);line-height:1;letter-spacing:-.03em;color:var(--pebble);font-variant-numeric:tabular-nums;margin-top:4px}
+.loss small{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+
+/* reel */
+.reel{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center}
+.rphone{width:150px;aspect-ratio:9/16;border-radius:24px;padding:5px;background:linear-gradient(145deg,#3a3a46,#0c0d13 40%,#2a2a35);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.18),0 24px 50px -18px rgba(0,0,0,.85)}
+.rphone video{width:100%;height:100%;object-fit:cover;border-radius:20px;background:#000}
+blockquote{margin:0;font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+blockquote cite{display:block;margin-top:10px;font-family:var(--body);font-style:normal;font-size:13px;font-weight:700;color:var(--muted)}
+
+/* steps */
+.steps{display:flex;flex-direction:column;gap:14px;margin:0;padding:18px;list-style:none}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.steps b{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:800;background:rgba(209,254,81,.14);color:var(--lime);box-shadow:inset 0 0 0 1px rgba(209,254,81,.35)}
+.steps p{margin:5px 0 0;font-size:15.5px}
+.steps code{font-family:var(--display);font-weight:800;letter-spacing:.08em;color:var(--lime)}
+
+/* outro photo */
+.suit{position:relative;margin:0;border-radius:26px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(120,106,247,.6),inset 0 0 0 1px var(--line)}
+.suit img{width:100%;height:auto;aspect-ratio:900/1258;object-fit:cover}
+.suit figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 18px 18px;display:flex;flex-direction:column;gap:8px;background:linear-gradient(180deg,transparent,rgba(6,9,17,.85) 45%,rgba(6,9,17,.96))}
+.suit b{font-family:var(--display);font-weight:800;font-size:34px;line-height:1;letter-spacing:-.03em}
+.suit figcaption>span{color:var(--pastel);font-weight:700;font-size:14px}
+.suit .cta{margin-top:6px}
+/* faq */
+details{border-bottom:1px solid var(--line);padding-block:14px}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:800;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--lime);font-size:22px;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:8px 0 0;color:#cfcde4;font-size:15px}
+
+footer{padding-block:44px 24px;text-align:center;color:#77749a;font-size:12.5px;display:flex;flex-direction:column;gap:6px}
+footer a{color:var(--pastel);font-weight:700}
+
+/* sticky code bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));background:rgba(6,9,17,.82);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);box-shadow:0 -1px 0 var(--line)}
+.bar .in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:10px}
+.bar .chip{border:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:6px 14px;border-radius:16px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px var(--line);text-align:left}
+.bar .chip small{font-size:10.5px;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.bar .chip strong{font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:.1em}
+.bar .chip.done{box-shadow:inset 0 0 0 1.5px var(--lime)}
+.bar .cta{min-height:54px;font-size:17px;border-radius:16px}
+
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));z-index:30;transform:translate(-50%,16px);opacity:0;pointer-events:none;background:var(--lime);color:var(--night);font-weight:800;font-size:14px;padding:10px 16px;border-radius:999px;transition:.3s var(--ease);white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (min-width:760px){
+  .hero{padding-top:30px}
+  .stage{height:470px}
+}
+@media (max-width:380px){.stage{height:370px}.big{font-size:50px}.reel{grid-template-columns:120px 1fr}.rphone{width:120px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="field" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div></div>
+
+<main>
+  <div class="wrap">
+    <div class="top">
+      <div class="lock">A-ROD <span class="x">×</span> <img src="assets/fresha-white.png" alt="Fresha"></div>
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" id="b-en" aria-pressed="true" aria-label="English"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#fff"/><g fill="#B22234"><rect width="20" height="1.08"/><rect y="2.15" width="20" height="1.08"/><rect y="4.31" width="20" height="1.08"/><rect y="6.46" width="20" height="1.08"/><rect y="8.62" width="20" height="1.08"/><rect y="10.77" width="20" height="1.08"/><rect y="12.92" width="20" height="1.08"/></g><rect width="8.5" height="7.54" fill="#3C3B6E"/><g fill="#fff"><circle cx="1.6" cy="1.4" r=".45"/><circle cx="3.7" cy="1.4" r=".45"/><circle cx="5.8" cy="1.4" r=".45"/><circle cx="2.65" cy="2.9" r=".45"/><circle cx="4.75" cy="2.9" r=".45"/><circle cx="6.85" cy="2.9" r=".45"/><circle cx="1.6" cy="4.4" r=".45"/><circle cx="3.7" cy="4.4" r=".45"/><circle cx="5.8" cy="4.4" r=".45"/><circle cx="2.65" cy="5.9" r=".45"/><circle cx="4.75" cy="5.9" r=".45"/><circle cx="6.85" cy="5.9" r=".45"/></g></svg>EN</button>
+        <button type="button" id="b-es" aria-pressed="false" aria-label="Español"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#AA151B"/><rect y="3.5" width="20" height="7" fill="#F1BF00"/></svg>ES</button>
+      </div>
+    </div>
+
+    <div class="hero">
+      <span class="eyebrow"><span class="dot"></span><span data-t="eyebrow">A-ROD's code · live now</span></span>
+      <h1 data-t="h1">Your chair, <em>booked while you sleep.</em></h1>
+      <p class="lede" data-t="lede">Clients book themselves 24/7, deposits stop no-shows, and Fresha answers the texts while you cut.</p>
+
+      <div class="stage" aria-hidden="true">
+        <div class="phone"><div class="scr" id="scr">
+          <span class="isl"></span><span class="moon"></span>
+          <div class="clock"><b id="clk">3:07</b><span id="clkd" data-t="sat">Saturday</span></div>
+          <div class="feed" id="feed"></div>
+        </div></div>
+        <img class="me" src="assets/arod-hero.webp" alt="" width="900" height="1200">
+        <div class="tag" id="tag" data-t="tag">You're asleep. It's booking.</div>
+      </div>
+
+      <div class="ticket">
+        <div class="big">30%<small data-t="off">OFF</small></div>
+        <div class="for" data-t="for">your Fresha subscription</div>
+        <div class="codebox">
+          <span class="code">AROD30</span>
+          <button type="button" class="copy" id="copy1" data-t="copy">Copy code</button>
+        </div>
+      </div>
+
+      <a class="cta" id="cta1" href="https://join.fresha.com/A-Rod" target="_blank" rel="noopener">
+        <span data-t="cta">Copy AROD30 &amp; sign up</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="fine" data-t="fine">One tap copies the code. Paste AROD30 when Fresha asks for a promo code. New accounts only.</p>
+    </div>
+
+    <section>
+      <p class="label" data-t="whatL">What changes</p>
+      <h2 data-t="whatH">Same chair. Less chaos.</h2>
+      <div class="scenes">
+        <div class="scene panel">
+          <div class="ui" data-ui aria-hidden="true">
+            <div class="card" data-s="0"><span class="av">MJ</span><div class="cx"><b>Marcus J.</b><small data-t="u1svc">Skin fade · Sat 10:00</small></div><span class="chip" data-x="1"><i data-t="u1pend">Pending</i><i data-t="u1paid">€10 paid ✓</i></span></div>
+            <div class="note" data-s="2"><span class="ic bell">🔔</span><span data-t="u1rem">Reminder sent · 24h before</span></div>
+            <div class="note good" data-s="3"><span class="ic">✓</span><span data-t="u1keep">No-show? You still keep the €10</span></div>
+          </div>
+          <div class="sx"><h3 data-t="s1h">No-shows pay you anyway</h3><p><span class="was" data-t="s1a">Before:</span> <span data-t="s1b">an empty chair and a lost hour.</span> <span class="now" data-t="s1c">Now:</span> <span data-t="s1d">a deposit at booking, reminders before the cut.</span></p></div>
+        </div>
+        <div class="scene panel">
+          <div class="ui chat" data-ui aria-hidden="true">
+            <div class="msg in" data-s="0" data-t="u2a">yo you got anything sat?</div>
+            <div class="typing" data-s="1" data-h="2"><i></i><i></i><i></i></div>
+            <div class="msg out" data-s="2"><small>AI Concierge</small><span data-t="u2b">Sat 10:30 is open. Want it?</span></div>
+            <div class="msg in" data-s="3" data-t="u2c">yes 🙏</div>
+            <div class="pill" data-s="4" data-t="u2d">Booked · Sat 10:30 ✓</div>
+          </div>
+          <div class="sx"><h3 data-t="s2h">Texts answered for you</h3><p><span class="was" data-t="s1a">Before:</span> <span data-t="s2b">"u up?" at 3 AM, mid-fade.</span> <span class="now" data-t="s1c">Now:</span> <span data-t="s2d">Fresha's AI concierge replies and books them.</span></p></div>
+        </div>
+        <div class="scene panel">
+          <div class="ui pick" data-ui aria-hidden="true">
+            <div class="ph" data-s="0"><b data-t="u3day">Sat 23</b><small data-t="u3open">4 open slots</small></div>
+            <div class="slots" data-s="0"><span class="off">9:00</span><span>10:30</span><span class="tgt" data-x="1">11:00</span><span>13:00</span><span class="off">14:30</span><span>16:00</span></div>
+            <div class="go" data-s="0" data-x="2"><i data-t="u3btn">Book 11:00</i><i data-t="u3done">Booked ✓ See you Sat</i></div>
+            <span class="finger" data-s="1" data-h="2"></span>
+          </div>
+          <div class="sx"><h3 data-t="s3h">Clients just tap a button</h3><p><span class="was" data-t="s1a">Before:</span> <span data-t="s3b">ten messages to find one slot.</span> <span class="now" data-t="s1c">Now:</span> <span data-t="s3d">they see your open slots and book in seconds.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="label" data-t="calcL">Do the math</p>
+      <h2 data-t="calcH">What are empty chairs costing you?</h2>
+      <div class="panel calc">
+        <div class="row"><label for="price"><span data-t="price">Your average service</span><output id="po">$40</output></label><input type="range" id="price" min="15" max="150" step="5" value="40"></div>
+        <div class="row"><label for="miss"><span data-t="miss">No-shows per week</span><output id="mo">3</output></label><input type="range" id="miss" min="1" max="15" step="1" value="3"></div>
+        <div class="loss"><span data-t="lossL">Lost every year</span><b id="loss">$6,000</b><small data-t="lossS">Based on 50 working weeks.</small></div>
+        <a class="cta" href="https://join.fresha.com/A-Rod" target="_blank" rel="noopener" data-copy><span data-t="cta2">Stop the leak with AROD30</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel reel">
+        <div class="rphone"><video src="assets/reel.mp4" poster="assets/reel-poster.jpg" autoplay muted loop playsinline aria-label="A-ROD reel"></video></div>
+        <blockquote><span data-t="quote">"You're not a barber. You're a receptionist who cuts hair 24/7 for free."</span><cite data-t="cite">A-ROD · NAHA Barber of the Year 2024</cite></blockquote>
+      </div>
+    </section>
+
+    <section>
+      <p class="label" data-t="howL">How to claim it</p>
+      <h2 data-t="howH">Three steps. Two minutes.</h2>
+      <ol class="steps panel">
+        <li><b>1</b><p data-t="st1">Tap the green button. AROD30 is copied for you.</p></li>
+        <li><b>2</b><p data-t="st2">Create your Fresha account and add your services.</p></li>
+        <li><b>3</b><p data-t="st3">When Fresha asks for a promo code, paste <code>AROD30</code>. That's your 30% off.</p></li>
+      </ol>
+    </section>
+
+    <section>
+      <p class="label">FAQ</p>
+      <details><summary data-t="q1">Who is this for?</summary><p data-t="a1">Barbers, stylists, nail techs and beauty pros. Solo in a suite or running a full shop.</p></details>
+      <details><summary data-t="q2">I already use Fresha. Can I use the code?</summary><p data-t="a2">The code is for new Fresha accounts. Fresha sets the offer terms.</p></details>
+      <details><summary data-t="q3">Where do I put the code?</summary><p data-t="a3">During sign-up, in the promo code field. Copy it above if you haven't yet.</p></details>
+      <details><summary data-t="q4">The code didn't work. What now?</summary><p data-t="a4">DM me "FRESHA" on Instagram @arod23pr and my team will sort it out.</p></details>
+    </section>
+
+    <section class="outro"><figure class="suit"><img src="assets/arod-suit.webp" alt="A-ROD" width="900" height="1258" loading="lazy"><figcaption><b data-t="outH">See you inside.</b><span data-t="outS">Code AROD30 · 30% off your Fresha subscription</span><a class="cta" href="https://join.fresha.com/A-Rod" target="_blank" rel="noopener" data-copy><span data-t="cta">Copy AROD30 &amp; sign up</span></a></figcaption></figure></section>
+  </div>
+
+  <footer class="wrap">
+    <span data-t="foot1">A-ROD · Fresha Global Ambassador · Paid partnership with Fresha</span>
+    <span><a href="https://www.instagram.com/arod23pr/" target="_blank" rel="noopener">@arod23pr</a></span>
+  </footer>
+</main>
+
+<div class="bar" role="region" aria-label="Your code">
+  <div class="in">
+    <button type="button" class="chip" id="copy2"><small data-t="yourCode">Your code</small><strong>AROD30</strong></button>
+    <a class="cta" id="cta3" href="https://join.fresha.com/A-Rod" target="_blank" rel="noopener" data-copy><span data-t="ctaBar">Get 30% off</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+
+<script>
+(function(){
+var JOIN="https://join.fresha.com/A-Rod", CODE="AROD30";
+var T={
+ en:{u1svc:"Skin fade · Sat 10:00",u1pend:"Deposit pending",u1paid:"€10 paid ✓",u1rem:"Reminder sent · 24h before",u1keep:"No-show? You still keep the €10",u2a:"yo you got anything sat?",u2b:"Sat 10:30 is open. Want it?",u2c:"yes 🙏",u2d:"Booked · Sat 10:30 ✓",u3day:"Sat 23",u3open:"4 open slots",u3btn:"Book 11:00",u3done:"Booked ✓ See you Sat",outH:"See you inside.",outS:"Code AROD30 · 30% off your Fresha subscription",eyebrow:"A-ROD's code · live now",h1:"Your chair, <em>booked while you sleep.</em>",lede:"Clients book themselves 24/7, deposits stop no-shows, and Fresha answers the texts while you cut.",sat:"Saturday",tag:"You're asleep. It's booking.",tagDay:"3 new bookings by 7 AM",off:"OFF",for:"your Fresha subscription",copy:"Copy code",copied:"Copied ✓",cta:"Copy AROD30 &amp; sign up",fine:"One tap copies the code. Paste AROD30 when Fresha asks for a promo code. New accounts only.",whatL:"What changes",whatH:"Same chair. Less chaos.",s1h:"No-shows pay you anyway",s1a:"Before:",s1b:"an empty chair and a lost hour.",s1c:"Now:",s1d:"a deposit at booking, reminders before the cut.",s2h:"Texts answered for you",s2b:"\"u up?\" at 3 AM, mid-fade.",s2d:"Fresha's AI concierge replies and books them.",s3h:"Clients just tap a button",s3b:"ten messages to find one slot.",s3d:"they see your open slots and book in seconds.",calcL:"Do the math",calcH:"What are empty chairs costing you?",price:"Your average service",miss:"No-shows per week",lossL:"Lost every year",lossS:"Based on 50 working weeks.",cta2:"Stop the leak with AROD30",quote:"“You're not a barber. You're a receptionist who cuts hair 24/7 for free.”",cite:"A-ROD · NAHA Barber of the Year 2024",howL:"How to claim it",howH:"Three steps. Two minutes.",st1:"Tap the green button. AROD30 is copied for you.",st2:"Create your Fresha account and add your services.",st3:"When Fresha asks for a promo code, paste <code>AROD30</code>. That's your 30% off.",q1:"Who is this for?",a1:"Barbers, stylists, nail techs and beauty pros. Solo in a suite or running a full shop.",q2:"I already use Fresha. Can I use the code?",a2:"The code is for new Fresha accounts. Fresha sets the offer terms.",q3:"Where do I put the code?",a3:"During sign-up, in the promo code field. Copy it above if you haven't yet.",q4:"The code didn't work. What now?",a4:"DM me \"FRESHA\" on Instagram @arod23pr and my team will sort it out.",foot1:"A-ROD · Fresha Global Ambassador · Paid partnership with Fresha",yourCode:"Your code",ctaBar:"Get 30% off",toast:"AROD30 copied. Paste it at sign-up.",
+  feed:[["text","Marcus","bro u up?"],["book","Jay booked","Sat 10:00 · Paid ✓"],["text","Luis","squeeze me in sat?"],["book","Luis booked","Sat 11:30 · Paid ✓"],["book","Dre booked","Sat 13:00 · Paid ✓"]],day:"Good morning"},
+ es:{u1svc:"Skin fade · sáb 10:00",u1pend:"Depósito pendiente",u1paid:"€10 pagado ✓",u1rem:"Recordatorio enviado · 24h antes",u1keep:"¿No-show? Igual te quedas los €10",u2a:"bro ¿tienes algo el sábado?",u2b:"El sábado a las 10:30 está libre. ¿Lo quieres?",u2c:"sí 🙏",u2d:"Reservado · sáb 10:30 ✓",u3day:"sáb 23",u3open:"4 horas libres",u3btn:"Reservar 11:00",u3done:"Reservado ✓ Nos vemos el sábado",outH:"Nos vemos dentro.",outS:"Código AROD30 · 30% off en tu suscripción de Fresha",eyebrow:"Código de A-ROD · activo",h1:"Tu silla, <em>reservada mientras duermes.</em>",lede:"Tus clientes reservan solos 24/7, los depósitos frenan los no-shows y Fresha contesta los mensajes mientras cortas.",sat:"sábado",tag:"Tú duermes. Fresha reserva.",tagDay:"3 citas nuevas antes de las 7",off:"OFF",for:"en tu suscripción de Fresha",copy:"Copiar código",copied:"Copiado ✓",cta:"Copia AROD30 y regístrate",fine:"Un toque copia el código. Pega AROD30 cuando Fresha pida el código promocional. Solo cuentas nuevas.",whatL:"Lo que cambia",whatH:"La misma silla. Sin el caos.",s1h:"Los no-shows igual te pagan",s1a:"Antes:",s1b:"silla vacía y una hora perdida.",s1c:"Ahora:",s1d:"depósito al reservar y recordatorios antes del corte.",s2h:"Mensajes contestados por ti",s2b:"\"¿estás?\" a las 3 AM, en medio del fade.",s2d:"el AI concierge de Fresha contesta y agenda.",s3h:"Tus clientes solo tocan un botón",s3b:"diez mensajes para encontrar un hueco.",s3d:"ven tus horas libres y reservan en segundos.",calcL:"Haz la cuenta",calcH:"¿Cuánto te cuestan las sillas vacías?",price:"Tu servicio promedio",miss:"No-shows por semana",lossL:"Perdido cada año",lossS:"Basado en 50 semanas de trabajo.",cta2:"Para la fuga con AROD30",quote:"“No eres barbero. Eres un recepcionista que corta pelo 24/7 y de gratis.”",cite:"A-ROD · NAHA Barbero del Año 2024",howL:"Cómo reclamarlo",howH:"Tres pasos. Dos minutos.",st1:"Toca el botón verde. AROD30 se copia solo.",st2:"Crea tu cuenta de Fresha y añade tus servicios.",st3:"Cuando Fresha pida el código promocional, pega <code>AROD30</code>. Ese es tu 30% off.",q1:"¿Para quién es?",a1:"Barberos, estilistas, técnicas de uñas y profesionales de belleza. Solo en un suite o con barbería completa.",q2:"Ya uso Fresha. ¿Puedo usar el código?",a2:"El código es para cuentas nuevas de Fresha. Fresha define los términos de la oferta.",q3:"¿Dónde pongo el código?",a3:"Al registrarte, en el campo de código promocional. Cópialo arriba si aún no lo hiciste.",q4:"El código no funcionó. ¿Y ahora?",a4:"Escríbeme \"FRESHA\" por Instagram @arod23pr y mi equipo lo resuelve.",foot1:"A-ROD · Embajador Global de Fresha · Colaboración pagada con Fresha",yourCode:"Tu código",ctaBar:"30% off ya",toast:"AROD30 copiado. Pégalo al registrarte.",
+  feed:[["text","Marcus","bro ¿estás?"],["book","Jay reservó","sáb 10:00 · Pagado ✓"],["text","Luis","¿me metes el sábado?"],["book","Luis reservó","sáb 11:30 · Pagado ✓"],["book","Dre reservó","sáb 13:00 · Pagado ✓"]],day:"Buenos días"}
+};
+var lang="en";
+try{var s=localStorage.getItem("arod-lang");if(s)lang=s;else if((navigator.language||"").toLowerCase().indexOf("es")===0)lang="es";}catch(e){if((navigator.language||"").toLowerCase().indexOf("es")===0)lang="es";}
+function setLang(l){lang=l;document.documentElement.lang=l;
+  document.querySelectorAll("[data-t]").forEach(function(el){var v=T[l][el.dataset.t];if(v!=null)el.innerHTML=v;});
+  document.getElementById("b-en").setAttribute("aria-pressed",l==="en");document.getElementById("b-es").setAttribute("aria-pressed",l==="es");
+  try{localStorage.setItem("arod-lang",l);}catch(e){}
+  restart();}
+document.getElementById("b-en").onclick=function(){setLang("en")};
+document.getElementById("b-es").onclick=function(){setLang("es")};
+
+/* copy */
+var toastEl=document.getElementById("toast"),tt;
+function toast(m){toastEl.textContent=m;toastEl.classList.add("show");clearTimeout(tt);tt=setTimeout(function(){toastEl.classList.remove("show")},2600);}
+function copyCode(){
+  var ok=function(){var b=document.getElementById("copy1");b.textContent=T[lang].copied;b.classList.add("done");document.getElementById("copy2").classList.add("done");toast(T[lang].toast);};
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(CODE).then(ok,ok);}else{fallback();ok();}}catch(e){fallback();ok();}
+}
+function fallback(){try{var t=document.createElement("textarea");t.value=CODE;t.setAttribute("readonly","");t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}catch(e){}}
+document.getElementById("copy1").onclick=copyCode;
+document.getElementById("copy2").onclick=copyCode;
+document.querySelectorAll("#cta1,[data-copy]").forEach(function(a){a.addEventListener("click",copyCode);});
+
+/* phone story: 3:07 night, texts turn into bookings, then 7:00 morning */
+var feed=document.getElementById("feed"),scr=document.getElementById("scr"),clk=document.getElementById("clk"),clkd=document.getElementById("clkd"),tag=document.getElementById("tag"),timers=[];
+function note(kind,title,sub){var d=document.createElement("div");d.className="n "+kind;d.innerHTML='<i>'+(kind==="book"?"f":"💬")+'</i><div><b></b><small></small></div>';d.querySelector("b").textContent=title;d.querySelector("small").textContent=sub;return d;}
+function restart(){timers.forEach(clearTimeout);timers=[];feed.innerHTML="";scr.classList.remove("day");clk.textContent="3:07";clkd.textContent=T[lang].sat;tag.textContent=T[lang].tag;
+  var f=T[lang].feed,still=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(still){f.forEach(function(x){feed.prepend(note(x[0],x[1],x[2]))});return;}
+  /* show two right away so the first frame is never empty */
+  feed.prepend(note(f[0][0],f[0][1],f[0][2]));feed.prepend(note(f[1][0],f[1][1],f[1][2]));
+  for(var i=2;i<f.length;i++)(function(x,k){timers.push(setTimeout(function(){feed.prepend(note(x[0],x[1],x[2]));while(feed.children.length>4)feed.lastChild.remove();},900*k));})(f[i],i-1);
+  timers.push(setTimeout(function(){scr.classList.add("day");clk.textContent="7:00";clkd.textContent=T[lang].day;tag.textContent=T[lang].tagDay;},900*f.length));
+  timers.push(setTimeout(restart,900*f.length+3600));
+}
+
+/* calculator */
+var price=document.getElementById("price"),miss=document.getElementById("miss"),lossEl=document.getElementById("loss"),shown=6000,raf;
+function money(n){return "$"+Math.round(n).toLocaleString("en-US");}
+function calc(){var p=+price.value,m=+miss.value,target=p*m*50;document.getElementById("po").textContent="$"+p;document.getElementById("mo").textContent=m;
+  cancelAnimationFrame(raf);var from=shown,t0=performance.now();(function step(now){var k=Math.min(1,(now-t0)/450),e=1-Math.pow(1-k,3);shown=from+(target-from)*e;lossEl.textContent=money(shown);if(k<1)raf=requestAnimationFrame(step);})(t0);}
+price.oninput=calc;miss.oninput=calc;
+lossEl.textContent=money(+price.value*+miss.value*50);shown=+price.value*+miss.value*50;
+
+/* scene timelines: real UI steps, start fully shown so the first frame is complete */
+var uis=[].slice.call(document.querySelectorAll("[data-ui]"));
+function paint(ui,k){ui.querySelectorAll("[data-s]").forEach(function(e){var a=+e.dataset.s,h=e.dataset.h!=null?+e.dataset.h:99;e.classList.toggle("hide",!(k>=a&&k<h));});ui.querySelectorAll("[data-x]").forEach(function(e){e.classList.toggle("x",k>=+e.dataset.x);});}
+function maxStep(ui){var m=0;ui.querySelectorAll("[data-s],[data-x]").forEach(function(e){m=Math.max(m,+(e.dataset.s||0),+(e.dataset.x||0));});return m;}
+var still2=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+uis.forEach(function(ui,j){var m=maxStep(ui);paint(ui,m);if(still2)return;var k=m;
+  setTimeout(function tick(){k=k>=m+2?0:k+1;paint(ui,Math.min(k,m));setTimeout(tick,k===0?500:1100);},2200+j*500);});
+
+setLang(lang);
+})();
+</script>
+</body></html>
