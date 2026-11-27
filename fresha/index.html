@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta property="og:title" content="A-ROD x Fresha · 30% off with AROD30"><meta property="og:description" content="Code AROD30 for 30% off your Fresha subscription. Clients book 24/7, deposits stop no-shows."><meta property="og:image" content="https://yrodz23-ops.github.io/arod/fresha/assets/og.jpg"><style>:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta property="og:title" content="A-ROD x Fresha · 30% off with AROD30"><meta property="og:description" content="Code AROD30 for 30% off your Fresha subscription. Clients book 24/7, deposits stop no-shows."><meta property="og:image" content="https://fresha.arodllc.com/fresha/assets/og.jpg"><style>:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
 <title>A-ROD × Fresha</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="A-ROD's Fresha offer for barbers and beauty pros: code AROD30 for 30% off your Fresha subscription.">
@@ -205,7 +205,65 @@ footer a{color:var(--pastel);font-weight:700}
 
 @media (min-width:760px){
   .hero{padding-top:30px}
+  .wrap{max-width:680px}
 }
+/* Desktop: same page, laid out wide. Phones keep the single column above. */
+@media (min-width:1024px){
+  .wrap{max-width:1200px;padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px,env(safe-area-inset-right,0px))}
+  .top{padding-block:28px 10px}
+  .lock{font-size:20px}.lock img{height:24px}
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:56px;row-gap:22px;align-items:start;padding-block:40px 20px;
+    grid-template-areas:"eye stage" "h1 stage" "lede stage" "ticket stage" "cta stage" "fine stage" ". stage"}
+  .hero>.eyebrow{grid-area:eye;margin-top:30px;justify-self:start}
+  .hero>h1{grid-area:h1;font-size:clamp(56px,5.6vw,84px)}
+  .hero>.lede{grid-area:lede;font-size:20px;max-width:34ch}
+  .hero>.stage{grid-area:stage;margin:0;padding-block:30px 40px;min-height:620px}
+  .hero>.ticket{grid-area:ticket;max-width:520px;margin-top:8px}
+  .hero>.cta{grid-area:cta;max-width:520px}
+  .hero>.fine{grid-area:fine;max-width:520px;text-align:left}
+  .phone{width:min(52%,290px);margin-left:6%}
+  .me{right:-30px;top:-10px;width:84%;max-width:520px}
+  .tag{left:10%;bottom:34px;font-size:15px;padding:10px 16px}
+  section{padding-block:96px 0}
+  h2{font-size:clamp(40px,4vw,56px);margin-bottom:28px}
+  .label{font-size:13px}
+  .scenes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .scene{padding:22px;gap:20px}
+  .ui{min-height:210px}
+  .scene h3{font-size:20px}
+  .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 40px;padding:32px;align-items:center;
+    grid-template-areas:"r1 loss" "r2 loss" ". cta"}
+  .calc>.row:nth-of-type(1){grid-area:r1}
+  .calc>.row:nth-of-type(2){grid-area:r2}
+  .calc>.loss{grid-area:loss;padding:30px}
+  .calc>.cta{grid-area:cta}
+  .loss b{font-size:76px}
+  .reel{grid-template-columns:280px 1fr;gap:56px;padding:36px 48px}
+  .rphone{width:280px;border-radius:34px;padding:7px}
+  .rphone video{border-radius:28px}
+  blockquote{font-size:clamp(30px,3vw,42px);line-height:1.12}
+  blockquote cite{font-size:15px;margin-top:18px}
+  .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;background:none;box-shadow:none}
+  .steps li{grid-template-columns:1fr;gap:14px;padding:26px;border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));box-shadow:inset 0 0 0 1px var(--line)}
+  .steps b{width:48px;height:48px;font-size:20px}
+  .steps p{margin:0;font-size:17px}
+  .faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px}
+  .faq .label{grid-column:1/-1}
+  .faq details:nth-of-type(2){border-top:1px solid var(--line)}
+  .suit{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);align-items:center;background:linear-gradient(135deg,rgba(120,106,247,.35),rgba(61,53,217,.12) 60%,rgba(255,255,255,.03))}
+  .suit figcaption{position:static;padding:48px 56px;background:none;gap:14px}
+  .suit b{font-size:clamp(48px,5vw,72px)}
+  .suit figcaption>span{font-size:18px}
+  .suit .cta{max-width:440px;margin-top:14px}
+  footer{padding-block:64px 32px}
+  body{padding-bottom:0}
+  .bar{left:auto;right:max(24px,env(safe-area-inset-right,0px));bottom:max(24px,env(safe-area-inset-bottom,0px));width:440px;padding:10px;border-radius:24px;box-shadow:0 0 0 1px var(--line),0 24px 60px -16px rgba(0,0,0,.8);transform:translateY(140%);opacity:0;transition:transform .5s var(--spring),opacity .3s}
+  .bar.on{transform:none;opacity:1}
+  .toast{bottom:120px;left:auto;right:48px;transform:translateY(16px)}
+  .toast.show{transform:none}
+  details p,summary{font-size:17px}
+}
+@media (min-width:1024px) and (max-width:1199px){.hero>.stage{min-height:540px}}
 @media (max-width:380px){.big{font-size:50px}.reel{grid-template-columns:120px 1fr}.rphone{width:120px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -315,7 +373,7 @@ footer a{color:var(--pastel);font-weight:700}
       </ol>
     </section>
 
-    <section>
+    <section class="faq">
       <p class="label">FAQ</p>
       <details><summary data-t="q1">Who is this for?</summary><p data-t="a1">Barbers, stylists, nail techs and beauty pros. Solo in a suite or running a full shop.</p></details>
       <details><summary data-t="q2">I already use Fresha. Can I use the code?</summary><p data-t="a2">The code is for new Fresha accounts. Fresha sets the offer terms.</p></details>
@@ -404,5 +462,8 @@ uis.forEach(function(ui,j){var m=maxStep(ui);paint(ui,m);if(still2)return;var k=
 
 setLang(lang);
 })();
+
+(function(){var b=document.querySelector('.bar'),c=document.getElementById('cta1');if(!b||!c||!('IntersectionObserver' in window)){b&&b.classList.add('on');return}
+new IntersectionObserver(function(e){var r=e[0];b.classList.toggle('on',!r.isIntersecting&&r.boundingClientRect.top<0)}).observe(c)})();
 </script>
 </body></html>
