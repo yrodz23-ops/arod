@@ -80,6 +80,7 @@ h1 em{font-style:normal;color:var(--lime)}
 .n b{display:block;font-size:10.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .n small{display:block;font-size:10px;color:#55537a;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @keyframes drop{from{opacity:0;transform:translateY(-12px) scale(.94)}to{opacity:1;transform:none}}
+.hand{display:none}
 .tag{position:absolute;left:8%;bottom:20px;z-index:3;padding:8px 12px;border-radius:14px;background:var(--lime);color:var(--night);font-weight:800;font-size:13px;box-shadow:0 14px 30px -12px rgba(209,254,81,.6);transform:rotate(-4deg)}
 
 /* ticket */
@@ -222,7 +223,8 @@ footer a{color:var(--pastel);font-weight:700}
   .hero>.cta{grid-area:cta;max-width:520px}
   .hero>.fine{grid-area:fine;max-width:520px;text-align:left}
   .phone{width:min(52%,290px);margin-left:6%}
-  .me{right:20px;top:-10px;width:84%;max-width:520px;z-index:3}
+  .me{right:-5.6%;top:-10px;width:84%;max-width:520px}
+  .me.hand{display:block;z-index:3;filter:drop-shadow(-3px 7px 7px rgba(0,0,0,.45))}
   .tag{z-index:4}
   .tag{left:10%;bottom:34px;font-size:15px;padding:10px 16px}
   section{padding-block:96px 0}
@@ -270,7 +272,8 @@ footer a{color:var(--pastel);font-weight:700}
 @media (min-width:2200px){body{zoom:1.65}}
 @media (min-width:2800px){body{zoom:2}}
 @media (max-width:380px){.big{font-size:50px}.reel{grid-template-columns:120px 1fr}.rphone{width:120px}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){.blob,.cta::after,.dot,.finger,.typing i{animation:none!important}.n{animation:fadein .5s both!important}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
 </style>
 
 <div class="field" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div></div>
@@ -297,6 +300,7 @@ footer a{color:var(--pastel);font-weight:700}
           <div class="feed" id="feed"></div>
         </div></div>
         <img class="me" src="assets/arod-hero.webp" alt="" width="900" height="1200">
+        <img class="me hand" src="assets/arod-hand.webp" alt="" width="900" height="1200">
         <div class="tag" id="tag" data-t="tag">You're asleep. It's booking.</div>
       </div>
 
@@ -440,7 +444,7 @@ document.querySelectorAll("#cta1,[data-copy]").forEach(function(a){a.addEventLis
 var feed=document.getElementById("feed"),scr=document.getElementById("scr"),clk=document.getElementById("clk"),clkd=document.getElementById("clkd"),tag=document.getElementById("tag"),timers=[];
 function note(kind,title,sub){var d=document.createElement("div");d.className="n "+kind;d.innerHTML='<i>'+(kind==="book"?"f":"💬")+'</i><div><b></b><small></small></div>';d.querySelector("b").textContent=title;d.querySelector("small").textContent=sub;return d;}
 function restart(){timers.forEach(clearTimeout);timers=[];feed.innerHTML="";scr.classList.remove("day");clk.textContent="3:07";clkd.textContent=T[lang].sat;tag.textContent=T[lang].tag;
-  var f=T[lang].feed,still=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var f=T[lang].feed,still=false;
   if(still){f.forEach(function(x){feed.prepend(note(x[0],x[1],x[2]))});return;}
   /* show two right away so the first frame is never empty */
   feed.prepend(note(f[0][0],f[0][1],f[0][2]));feed.prepend(note(f[1][0],f[1][1],f[1][2]));
@@ -461,7 +465,7 @@ lossEl.textContent=money(+price.value*+miss.value*50);shown=+price.value*+miss.v
 var uis=[].slice.call(document.querySelectorAll("[data-ui]"));
 function paint(ui,k){ui.querySelectorAll("[data-s]").forEach(function(e){var a=+e.dataset.s,h=e.dataset.h!=null?+e.dataset.h:99;e.classList.toggle("hide",!(k>=a&&k<h));});ui.querySelectorAll("[data-x]").forEach(function(e){e.classList.toggle("x",k>=+e.dataset.x);});}
 function maxStep(ui){var m=0;ui.querySelectorAll("[data-s],[data-x]").forEach(function(e){m=Math.max(m,+(e.dataset.s||0),+(e.dataset.x||0));});return m;}
-var still2=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var still2=false;
 uis.forEach(function(ui,j){var m=maxStep(ui);paint(ui,m);if(still2)return;var k=m;
   setTimeout(function tick(){k=k>=m+2?0:k+1;paint(ui,Math.min(k,m));setTimeout(tick,k===0?500:1100);},2200+j*500);});
 
